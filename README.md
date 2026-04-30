@@ -1,0 +1,1 @@
+# Weights-Which-Gonna-Use\n\nModel weights mirror. See Releases tab for downloads.\n\n## DA3METRIC-LARGE\n```\nwget https://github.com/FankChen/Weights-Which-Gonna-Use/releases/download/da3metric-large-v1/DA3METRIC-LARGE.tar.gz\ntar xzf DA3METRIC-LARGE.tar.gz\n```
